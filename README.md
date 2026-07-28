@@ -7,7 +7,7 @@
 
 ## ✨ Features
 
-### Core Functionality (Task 04 Requirements)
+### Core Functionality 
 - ✅ **Add Tasks** - Create new tasks with titles
 - ✅ **Mark Completed** - Check off tasks when done
 - ✅ **Edit Tasks** - Modify existing task text
